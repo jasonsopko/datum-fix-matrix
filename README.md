@@ -1,12 +1,12 @@
 # DATUM fix matrix
 
-Generated 2026-12-07 11:41 UTC from the live repositories by `generate.py`; the page with color is at `docs/index.html` (GitHub Pages). Bold = merged where that build comes from; plain = a PR or branch exists; missing = no fix; n/a = no gateway.
+Generated 2026-12-08 02:12 UTC from the live repositories by `generate.py`; the page with color is at `docs/index.html` (GitHub Pages). Bold = merged where that build comes from; plain = a PR or branch exists; missing = no fix; n/a = no gateway.
 
 | Fix | OCEAN | innerhat | CONVOY | FlyTheElephant | MaVeTh | Lazarus |
 |---|---|---|---|---|---|---|
 | **Payouts: a wrong answer here pays miners short** | | | | | | |
-| Full payout coinbase on BLAKE2b jobs (class 4, not the 755-byte class 2) | missing | missing | **merged #8** | **on master** | **on master** | branch blake2b-unsplit-coinbase |
-| Never pair the pool-only class 0 with a full template when the coinbaser is late | missing | missing | #13 open | missing | missing | branch late-coinbaser-convoy |
+| Full payout coinbase on BLAKE2b jobs (class 4, not the 755-byte class 2) | missing | missing | **merged #8** | **on master** | **on master** | n/a |
+| Never pair the pool-only class 0 with a full template when the coinbaser is late | missing | missing | missing | missing | missing | n/a |
 | Sigop budget on payout outputs (a big P2PKH split can exceed the block limit) | missing | missing | #10 closed | **on master** | missing | n/a |
 | Block weight accounted with the 164-byte header and the coinbase's real static size | missing | missing | #10 closed | **on master** | missing | n/a |
 | Coinbaser wait race / lost wakeup | **merged #229** | missing | **merged #9** | missing | missing | n/a |
@@ -15,19 +15,19 @@ Generated 2026-12-07 11:41 UTC from the live repositories by `generate.py`; the 
 | Bound the 0x50 0x11 transaction reply to the buffer | **merged #235** | missing | **merged #2** | missing | missing | n/a |
 | Header XOR through memcpy (undefined behavior) | missing | missing | #5 closed | missing | missing | n/a |
 | **Operations: blocks and logs** | | | | | | |
-| submitblock "duplicate" treated as the block being accepted | #233 open | missing | **merged #3** | missing | missing | branch blake2b-unsplit-coinbase |
-| Log the node's JSON-RPC error instead of dropping it | missing | missing | #4 open | missing | missing | branch blake2b-unsplit-coinbase |
+| submitblock "duplicate" treated as the block being accepted | #233 open | missing | **merged #3** | missing | missing | n/a |
+| Log the node's JSON-RPC error instead of dropping it | missing | missing | #4 open | missing | missing | n/a |
 | Logger waits for its writer thread at init | **merged #231** | missing | #6 closed | missing | missing | n/a |
 | Name the client that found a block | missing | missing | #7 open | missing | missing | n/a |
 | Warn about BLAKE2b misconfiguration before it costs a block | missing | missing | missing | missing | missing | n/a |
-| Template PoW on the status page | missing | missing | missing | missing | missing | branch blake2b-unsplit-coinbase |
-| BLAKE2b setup guide | missing | missing | missing | missing | missing | branch blake2b-unsplit-coinbase |
-| Share prevalidation, share hash on node-check lines, log rotation | missing | missing | missing | missing | missing | branch blake2b-unsplit-coinbase |
+| Template PoW on the status page | missing | missing | missing | missing | missing | n/a |
+| BLAKE2b setup guide | missing | missing | missing | missing | missing | n/a |
+| Share prevalidation, share hash on node-check lines, log rotation | missing | missing | missing | missing | missing | n/a |
 | Smart logging by state (NoFlames) | missing | missing | missing | missing | missing | n/a |
 | Drop the forced BIP9 bit 4 (high-hash), headline warning, mainnet address display | missing | missing | missing | missing | missing | n/a |
 | **Platform** | | | | | | |
-| Luke's 64-bit Prime ID, submitblock failure handling, oversized tag, jsonrpc free | missing | missing | **on master** | **on master** | **on master** | branch late-coinbaser-convoy |
-| Wire-time fixes and macOS build (August 26 batch) | missing | missing | **on master** | **on master** | **on master** | branch blake2b-unsplit-coinbase |
+| Luke's 64-bit Prime ID, submitblock failure handling, oversized tag, jsonrpc free | missing | missing | **on master** | **on master** | **on master** | n/a |
+| Wire-time fixes and macOS build (August 26 batch) | missing | missing | **on master** | **on master** | **on master** | n/a |
 
 ## What people install
 
