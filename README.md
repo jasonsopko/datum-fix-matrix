@@ -1,6 +1,6 @@
 # DATUM fix matrix
 
-Generated 2026-12-08 13:22 UTC from the live repositories by `generate.py`; the page with color is at `docs/index.html` (GitHub Pages). Bold = merged where that build comes from; plain = a PR or branch exists; missing = no fix; n/a = no gateway.
+Generated 2026-12-09 00:48 UTC from the live repositories by `generate.py`; the page with color is at `docs/index.html` (GitHub Pages). Bold = merged where that build comes from; plain = a PR or branch exists; missing = no fix; n/a = no gateway.
 
 | Fix | OCEAN | innerhat | CONVOY | FlyTheElephant | MaVeTh | Lazarus |
 |---|---|---|---|---|---|---|
@@ -12,10 +12,10 @@ Generated 2026-12-08 13:22 UTC from the live repositories by `generate.py`; the 
 | Coinbaser wait race / lost wakeup | **merged #229** | missing | **merged #9** | missing | missing | n/a |
 | **Safety: malformed input from the pool or a miner** | | | | | | |
 | Job-validation parser bounds and clz(0) guard | **merged #236** | missing | #11 closed | missing | missing | n/a |
-| Bound the 0x50 0x11 transaction reply to the buffer | **merged #235** | missing | **merged #2** | missing | missing | n/a |
+| Bound the 0x50 0x11 transaction reply to the buffer | **merged #235** | missing | **merged #2** | **on master** | missing | n/a |
 | Header XOR through memcpy (undefined behavior) | missing | missing | #5 closed | missing | missing | n/a |
 | **Operations: blocks and logs** | | | | | | |
-| submitblock "duplicate" treated as the block being accepted | #233 open | missing | **merged #3** | missing | missing | n/a |
+| submitblock "duplicate" treated as the block being accepted | #233 open | missing | **merged #3** | **on master** | missing | n/a |
 | Log the node's JSON-RPC error instead of dropping it | missing | missing | #4 open | missing | missing | n/a |
 | Logger waits for its writer thread at init | **merged #231** | missing | #6 closed | missing | missing | n/a |
 | Name the client that found a block | missing | missing | #7 open | missing | missing | n/a |
@@ -36,6 +36,6 @@ Generated 2026-12-08 13:22 UTC from the live repositories by `generate.py`; the 
 | Léo Haf's StartOS package, mempool.guide registry (Retropex/datum-gateway-startos, branch pow) | `?` | missing |
 | paulscode's StartOS package (paulscode/datum-blake2b-startos) | `paulscode/datum_gateway at 4e05599` | missing |
 | gridlabs gridpool appliance (gridlabs-science/datum-gateway-blake2b-gridpool, branch develop) | `gridlabs-science/datum-gateway-blake2b-gridpool at develop` | **present** |
-| FlyTheElephant's build (master) | `FlyTheElephant1/datum_gateway at master` | **present** |
+| FlyTheElephant's build (master) | `FlyTheElephant1/datum_gateway at master` | missing |
 
 To add a fix, append an entry to `FIXES` in `generate.py`: a marker regex, a file path or a commit, plus PR numbers per repository.

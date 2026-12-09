@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-08 13:22 UTC",
+ "generated": "2026-12-09 00:48 UTC",
  "columns": [
   "OCEAN",
   "innerhat",
@@ -212,8 +212,8 @@
      "text": "merged #2"
     },
     {
-     "state": "bad",
-     "text": "missing"
+     "state": "ok",
+     "text": "on master"
     },
     {
      "state": "bad",
@@ -275,8 +275,8 @@
      "text": "merged #3"
     },
     {
-     "state": "bad",
-     "text": "missing"
+     "state": "ok",
+     "text": "on master"
     },
     {
      "state": "bad",
@@ -644,8 +644,8 @@
   {
    "label": "FlyTheElephant's build (master)",
    "built": "FlyTheElephant1/datum_gateway at master",
-   "state": "ok",
-   "text": "present"
+   "state": "bad",
+   "text": "missing"
   }
  ]
 }
